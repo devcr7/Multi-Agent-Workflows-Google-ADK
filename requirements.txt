@@ -1,0 +1,2 @@
+google-adk[database]>=1.32.0
+litellm>=1.60.0
